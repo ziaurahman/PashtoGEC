@@ -78,7 +78,7 @@ Coverage varies considerably across error categories. Results should be interpre
 
 ## Recommended use
 
-1. Extract the three CSV files and load them using UTF-8 encoding.
+1. Load the three CSV files using UTF-8 encoding.
 2. Use `input_text` as the model input and `target_text` as its correction target.
 3. Train on the training partition only.
 4. Use validation data for model selection and parameter tuning.
