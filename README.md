@@ -15,13 +15,11 @@ The dataset comprises **15,774 sentence pairs** across **4,377 source groups**, 
 | Test | 2,366 | 15% | 232 |
 | **Total** | **15,774** | **100%** | **4,377** |
 
-The accompanying `ConferencePaperDataset.zip` contains the three model-ready CSV partitions. In the original frozen distribution these are named:
+The accompanying files contains the three model-ready CSV partitions. In the original frozen distribution these are named:
 
 - `train_model_pairs.csv`: training data.
 - `validation_model_pairs.csv`: development and validation data.
 - `test_model_pairs.csv`: held-out evaluation data.
-
-The partitions were generated using a deterministic seed (20261129), source-group assignment and error-category balancing. Variants associated with the same source group are kept within a single partition. The frozen partitions were checked for overlap in pair identifiers, source groups, exact input sentences and exact target sentences; no cross-partition overlap was found for these fields.
 
 ## Data format
 
